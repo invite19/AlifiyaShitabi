@@ -17,6 +17,7 @@ body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 .screen{display:none;width:390px;margin:0 auto;overflow:hidden}
 .screen.on{display:block}
+body:has(#s-open.on){overflow:hidden}
 button,input,select{-webkit-tap-highlight-color:transparent}
 .err{margin:0;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:16px;color:#B0406A}
 
@@ -121,8 +122,8 @@ a{color:#7A4E00}a:hover{color:#5A3B12}
 <body>
 <main>
 <section class="screen" id="s-open" aria-label="Opening">
-<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #FFF9EA; font-family: 'Cormorant Garamond', serif">
-<img src="images/sky-pink.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 844px; object-fit: cover; object-position: right top; z-index: 0">
+<div id="openRoot" style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #FFF9EA; font-family: 'Cormorant Garamond', serif">
+<img src="images/sky-pink.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 100%; object-fit: cover; object-position: right top; z-index: 0">
 <img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -3s; position: absolute; left: 28px; top: 96px; width: 30px; height: 27px; transform: rotate(-8deg); z-index: 3">
 <img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -6s; position: absolute; left: 326px; top: 170px; width: 30px; height: 30px; transform: rotate(10deg); z-index: 3">
 
@@ -130,7 +131,7 @@ a{color:#7A4E00}a:hover{color:#5A3B12}
 <img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -4s; position: absolute; left: 239px; top: 728px; width: 28px; height: 25px; transform: rotate(12deg); z-index: 3">
 <img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -7s; position: absolute; left: 105px; top: 637px; width: 26px; height: 26px; transform: rotate(-10deg); z-index: 3">
 
-<div style="position: absolute; left: 0; right: 0; top: 300px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 32px; text-align: center">
+<div id="openKicker" style="position: absolute; left: 0; right: 0; top: 300px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 32px; text-align: center">
 <p class="rise d1" style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B">Something sweet is coming</p>
 
 
@@ -319,11 +320,19 @@ const screens = { open: document.getElementById("s-open"), invite: document.getE
 
 function fit() {
   const w = Math.min(window.innerWidth, 480);
-  const z = (w / 390).toFixed(4);
-  for (const s of Object.values(screens)) s.style.zoom = z;
+  const z = w / 390;
+  for (const s of Object.values(screens)) s.style.zoom = z.toFixed(4);
+  // Opening page: exactly one screen tall, content kept in proportion
+  const vh = (window.visualViewport ? window.visualViewport.height : window.innerHeight);
+  const H = Math.max(560, Math.round(vh / z));
+  document.getElementById("openRoot").style.height = H + "px";
+  const gTop = Math.round(H * 0.39);
+  document.getElementById("beeGroup").style.top = gTop + "px";
+  document.getElementById("openKicker").style.top = (gTop - 30) + "px";
 }
 fit();
 window.addEventListener("resize", fit);
+if (window.visualViewport) window.visualViewport.addEventListener("resize", fit);
 
 function show() {
   const h = location.hash.replace("#", "");
@@ -398,16 +407,8 @@ sendBtn.addEventListener("click", async () => {
     frame.name = "sheetSink"; frame.id = "sheetSink"; frame.hidden = true;
     document.body.appendChild(frame);
   }
-  const form = document.createElement("form");
-  form.method = "POST"; form.action = SHEET_URL; form.target = "sheetSink"; form.hidden = true;
-  for (const [k, v] of data) {
-    const i = document.createElement("input");
-    i.type = "hidden"; i.name = k; i.value = v; form.appendChild(i);
-  }
-  document.body.appendChild(form);
-  form.submit();
+  frame.src = SHEET_URL + "?" + data.toString() + "&t=" + Date.now();
   await new Promise((r) => setTimeout(r, 900));
-  form.remove();
   document.getElementById("thxYes").hidden = attending !== "Yes";
   document.getElementById("thxNo").hidden = attending === "Yes";
   document.getElementById("formWrap").hidden = true;
