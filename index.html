@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agarni Shita-bee</title>
+<meta name="description" content="You're invited to the Agarni Shita-bee on Friday, 15 January 2027.">
+<meta property="og:title" content="Agarni Shita-bee">
+<meta property="og:description" content="Our little bae bee is on the way! Friday, 15 January 2027 · 11:00 AM">
+<meta name="theme-color" content="#FFF9EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&amp;family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Parisienne&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#EAF4FB}
+body{overflow-x:hidden;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+.screen{display:none;width:390px;margin:0 auto;overflow:hidden}
+.screen.on{display:block}
+button,input,select{-webkit-tap-highlight-color:transparent}
+.err{margin:0;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:16px;color:#B0406A}
+
+body{margin:0;background:#FFF9EA}
+a{color:#7A4E00}a:hover{color:#5A3B12}
+.drift{animation:drift 4s ease-in-out infinite}
+.drift-slow,.sway,.flap,.flutter,.breathe{animation:none}
+.breathe{box-shadow:0 6px 16px rgba(200,140,20,.25)}
+.rise{animation:rise .9s ease-out both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.85s}
+.lag{animation-delay:-2s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.82)}}
+@keyframes flutter{0%,100%{translate:0 0}25%{translate:6px -10px}50%{translate:-4px -16px}75%{translate:-8px -6px}}
+@keyframes breathe{0%,100%{box-shadow:0 6px 16px rgba(200,140,20,.25),0 0 0 0 rgba(233,164,38,.35)}50%{box-shadow:0 8px 20px rgba(200,140,20,.3),0 0 0 10px rgba(233,164,38,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.flyaway{animation:flyaway 2.4s linear forwards;will-change:transform}
+@keyframes flyaway{0.00%{transform:translate(0.0px,0.0px) rotate(0.00deg) scale(1.000)}6.25%{transform:translate(-0.4px,-8.6px) rotate(0.19deg) scale(0.994)}12.50%{transform:translate(-0.3px,-25.2px) rotate(0.55deg) scale(0.981)}18.75%{transform:translate(1.7px,-49.4px) rotate(1.07deg) scale(0.964)}25.00%{transform:translate(7.2px,-80.3px) rotate(1.70deg) scale(0.942)}31.25%{transform:translate(17.3px,-117.4px) rotate(2.44deg) scale(0.917)}37.50%{transform:translate(32.7px,-160.1px) rotate(3.25deg) scale(0.889)}43.75%{transform:translate(53.4px,-207.5px) rotate(4.11deg) scale(0.860)}50.00%{transform:translate(78.8px,-258.8px) rotate(5.00deg) scale(0.830)}56.25%{transform:translate(107.7px,-312.6px) rotate(5.89deg) scale(0.800)}62.50%{transform:translate(138.6px,-367.5px) rotate(6.75deg) scale(0.771)}68.75%{transform:translate(169.7px,-421.7px) rotate(7.56deg) scale(0.743)}75.00%{transform:translate(199.2px,-473.1px) rotate(8.30deg) scale(0.718)}81.25%{transform:translate(225.4px,-519.2px) rotate(8.93deg) scale(0.696);opacity:0.94}87.50%{transform:translate(246.8px,-557.5px) rotate(9.45deg) scale(0.679);opacity:0.63}93.75%{transform:translate(262.1px,-585.3px) rotate(9.81deg) scale(0.666);opacity:0.31}100.00%{transform:translate(270.0px,-600.0px) rotate(10.00deg) scale(0.660);opacity:0.00}}
+.flyaway img{animation:buzz .08s linear infinite alternate}
+@keyframes buzz{from{translate:-1px 0;rotate:-2deg}to{translate:1px -1px;rotate:2deg}}
+.flyaway button{animation:dangle .7s ease-in-out infinite alternate;transform-origin:50% -40px}
+@keyframes dangle{from{rotate:-7deg}to{rotate:7deg}}
+.wiggle{animation:wiggle .18s ease-in-out infinite alternate}
+@keyframes wiggle{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.w1{animation:w1 7s ease-in-out infinite}
+.w2{animation:w2 8s ease-in-out infinite}
+.w3{animation:w3 9s ease-in-out infinite}
+.w4{animation:w4 7.5s ease-in-out infinite}
+@keyframes w1{0%,100%{translate:0 0}25%{translate:18px -14px}50%{translate:30px 6px}75%{translate:8px 16px}}
+@keyframes w2{0%,100%{translate:0 0}25%{translate:-16px -10px}50%{translate:-26px 12px}75%{translate:-6px 20px}}
+@keyframes w3{0%,100%{translate:0 0}30%{translate:14px 18px}60%{translate:-12px 26px}80%{translate:-18px 6px}}
+@keyframes w4{0%,100%{translate:0 0}35%{translate:-20px -16px}65%{translate:10px -24px}}
+@media (prefers-reduced-motion: reduce){.w1,.w2,.w3,.w4{animation:none!important}}
+.hover{animation:hover 2.6s ease-in-out infinite}
+@keyframes hover{0%,100%{translate:0 0}50%{translate:4px -9px}}
+
+
+body{margin:0;background:#FFF9EA}
+a{color:#7A4E00}a:hover{color:#5A3B12}
+.drift{animation:drift 4s ease-in-out infinite}
+.drift-slow,.sway,.flap,.flutter,.breathe{animation:none}
+.breathe{box-shadow:0 6px 16px rgba(200,140,20,.25)}
+.rise{animation:rise .9s ease-out both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.85s}
+.lag{animation-delay:-2s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.82)}}
+@keyframes flutter{0%,100%{translate:0 0}25%{translate:6px -10px}50%{translate:-4px -16px}75%{translate:-8px -6px}}
+@keyframes breathe{0%,100%{box-shadow:0 6px 16px rgba(200,140,20,.25),0 0 0 0 rgba(233,164,38,.35)}50%{box-shadow:0 8px 20px rgba(200,140,20,.3),0 0 0 10px rgba(233,164,38,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.trail{position:absolute;overflow:visible}
+.flybee{position:absolute;left:0;top:0;width:34px;height:28px;offset-anchor:center;offset-rotate:auto;animation:follow 9s linear infinite}
+@keyframes follow{0%{offset-distance:0%;opacity:0}8%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@media (prefers-reduced-motion: reduce){.flybee{animation:none!important;offset-distance:100%}}
+.w1{animation:w1 7s ease-in-out infinite}
+.w2{animation:w2 8s ease-in-out infinite}
+.w3{animation:w3 9s ease-in-out infinite}
+.w4{animation:w4 7.5s ease-in-out infinite}
+@keyframes w1{0%,100%{translate:0 0}25%{translate:18px -14px}50%{translate:30px 6px}75%{translate:8px 16px}}
+@keyframes w2{0%,100%{translate:0 0}25%{translate:-16px -10px}50%{translate:-26px 12px}75%{translate:-6px 20px}}
+@keyframes w3{0%,100%{translate:0 0}30%{translate:14px 18px}60%{translate:-12px 26px}80%{translate:-18px 6px}}
+@keyframes w4{0%,100%{translate:0 0}35%{translate:-20px -16px}65%{translate:10px -24px}}
+@media (prefers-reduced-motion: reduce){.w1,.w2,.w3,.w4{animation:none!important}}
+.hover{animation:hover 2.6s ease-in-out infinite}
+@keyframes hover{0%,100%{translate:0 0}50%{translate:4px -9px}}
+.pathbee{position:absolute;left:0;top:0;width:34px;height:40px;offset-anchor:70% 70%;offset-rotate:0deg;animation:follow 6s linear infinite}
+
+
+body{margin:0;background:#FFF9EA}
+a{color:#7A4E00}a:hover{color:#5A3B12}
+.drift{animation:drift 4s ease-in-out infinite}
+.drift-slow,.sway,.flap,.flutter,.breathe{animation:none}
+.breathe{box-shadow:0 6px 16px rgba(200,140,20,.25)}
+.rise{animation:rise .9s ease-out both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.85s}
+.lag{animation-delay:-2s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.82)}}
+@keyframes flutter{0%,100%{translate:0 0}25%{translate:6px -10px}50%{translate:-4px -16px}75%{translate:-8px -6px}}
+@keyframes breathe{0%,100%{box-shadow:0 6px 16px rgba(200,140,20,.25),0 0 0 0 rgba(233,164,38,.35)}50%{box-shadow:0 8px 20px rgba(200,140,20,.3),0 0 0 10px rgba(233,164,38,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.picked{background:#FFE9A8!important;border-color:#E9A426!important}
+.w1{animation:w1 7s ease-in-out infinite}
+.w2{animation:w2 8s ease-in-out infinite}
+.w3{animation:w3 9s ease-in-out infinite}
+.w4{animation:w4 7.5s ease-in-out infinite}
+@keyframes w1{0%,100%{translate:0 0}25%{translate:18px -14px}50%{translate:30px 6px}75%{translate:8px 16px}}
+@keyframes w2{0%,100%{translate:0 0}25%{translate:-16px -10px}50%{translate:-26px 12px}75%{translate:-6px 20px}}
+@keyframes w3{0%,100%{translate:0 0}30%{translate:14px 18px}60%{translate:-12px 26px}80%{translate:-18px 6px}}
+@keyframes w4{0%,100%{translate:0 0}35%{translate:-20px -16px}65%{translate:10px -24px}}
+@media (prefers-reduced-motion: reduce){.w1,.w2,.w3,.w4{animation:none!important}}
+
+.credit{position:absolute;left:0;right:0;bottom:10px;z-index:4;margin:0 auto;width:fit-content;padding:4px 12px;border-radius:999px;background:rgba(255,249,234,.82);font-family:Cinzel,serif;font-weight:600;font-size:9.5px;letter-spacing:.08em;color:#6B4B1E;text-align:center}.credit a{color:inherit;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<section class="screen" id="s-open" aria-label="Opening">
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #FFF9EA; font-family: 'Cormorant Garamond', serif">
+<img src="images/sky-pink.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 844px; object-fit: cover; object-position: right top; z-index: 0">
+<img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -3s; position: absolute; left: 28px; top: 96px; width: 30px; height: 27px; transform: rotate(-8deg); z-index: 3">
+<img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -6s; position: absolute; left: 326px; top: 170px; width: 30px; height: 30px; transform: rotate(10deg); z-index: 3">
+
+<img class="w1" src="images/sb3.webp" alt="" aria-hidden="true" style="animation-delay: -1s; position: absolute; left: 271px; top: 489px; width: 30px; height: 31px; transform: rotate(-6deg); z-index: 3">
+<img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -4s; position: absolute; left: 239px; top: 728px; width: 28px; height: 25px; transform: rotate(12deg); z-index: 3">
+<img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -7s; position: absolute; left: 105px; top: 637px; width: 26px; height: 26px; transform: rotate(-10deg); z-index: 3">
+
+<div style="position: absolute; left: 0; right: 0; top: 300px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 32px; text-align: center">
+<p class="rise d1" style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B">Something sweet is coming</p>
+
+
+</div>
+<div id="beeGroup" style="position: absolute; left: 0; right: 0; top: 330px; z-index: 2; display: flex; flex-direction: column; align-items: center">
+<img class="hover" src="images/cbee-front.webp" alt="Bee holding the button" style="width: 80px; height: 80px">
+<div aria-hidden="true" style="width: 1.5px; height: 40px; margin-top: -10px; background: #B98A3A"></div>
+<button class="breathe" type="button" id="openBtn" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: 999px; background: #F4B73A; color: #4A2F0C; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; letter-spacing: 0.04em; text-decoration: none; border: none; cursor: pointer">Tap to open</button>
+</div>
+<img src="images/meadow2.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 390px; height: 179px; z-index: 1"></div>
+
+</section>
+<section class="screen" id="s-invite" aria-label="Invitation">
+<div style="position: relative; width: 390px; height: 1900px; overflow: hidden; background: #FFF9EA">
+<img src="images/sky-plain-tall.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 1900px; object-fit: cover; object-position: center top; z-index: 0">
+<div style="position: absolute; left: 31px; top: 6px; width: 124px; height: 66px; z-index: 3"><svg aria-hidden="true" class="trail" viewBox="0 0 124 66" style="left: 0; top: 0; width: 124px; height: 66px"><path d="M 32 32 C 44 38, 56 44, 66 47 C 76 50, 86 47, 92 40 C 100 30, 96 14, 82 11 C 68 9, 62 22, 64 32 C 67 46, 76 58, 92 60 C 104 62, 114 56, 120 51" fill="none" stroke="#2B2620" stroke-width="1.3" stroke-dasharray="3 3.5" stroke-linecap="round"></path></svg><img class="pathbee" src="images/sb4bee.webp" alt="Bee flying along its dotted path" style="offset-path: path('M 120 51 C 114 56, 104 62, 92 60 C 76 58, 67 46, 64 32 C 62 22, 68 9, 82 11 C 96 14, 100 30, 92 40 C 86 47, 76 50, 66 47 C 56 44, 44 38, 32 32 C 24 28, 18 24, 14 18')"></div>
+<img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -6s; position: absolute; left: 4px; top: 478px; width: 26px; height: 23px; transform: rotate(-8deg); z-index: 3">
+<img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -9s; position: absolute; left: 358px; top: 720px; width: 26px; height: 26px; transform: rotate(8deg); z-index: 3">
+<img class="w1" src="images/sb3.webp" alt="" aria-hidden="true" style="animation-delay: -1s; position: absolute; left: 4px; top: 990px; width: 26px; height: 27px; transform: rotate(-6deg); z-index: 3">
+<img class="w2" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -4s; position: absolute; left: 360px; top: 1180px; width: 26px; height: 23px; transform: rotate(10deg); z-index: 3">
+<img class="w1" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -7s; position: absolute; left: 63px; top: 1709px; width: 26px; height: 26px; transform: rotate(-8deg); z-index: 3">
+<img class="w2" src="images/sb3.webp" alt="" aria-hidden="true" style="animation-delay: -10s; position: absolute; left: 260px; top: 1760px; width: 26px; height: 27px; transform: rotate(6deg); z-index: 3">
+<img src="images/hive3.webp" alt="" aria-hidden="true" style="position: absolute; right: 6px; top: 6px; width: 112px; height: 117px; z-index: 1">
+
+
+
+
+<div style="position: absolute; left: 287px; top: 1279px; width: 118px; height: 96px; z-index: 3"><svg class="trail" viewBox="0 0 118 96" style="left: 0; top: 0; width: 118px; height: 96px"><path d="M 6 86 C 30 80, 40 50, 30 40 C 20 30, 4 46, 18 54 C 40 66, 70 20, 112 10" fill="none" stroke="#2B2620" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"></path></svg><div class="flybee" role="img" aria-label="Bee flying along a dotted path" style="offset-path: path('M 6 86 C 30 80, 40 50, 30 40 C 20 30, 4 46, 18 54 C 40 66, 70 20, 112 10'); animation-duration: 7.5s; animation-delay: -5s"><svg viewBox="0 0 34 28" style="display: block; width: 34px; height: 28px; overflow: visible"><ellipse cx="13" cy="7" rx="5" ry="6.5" transform="rotate(-20 13 7)" fill="#FFFFFF" stroke="#1F1A14" stroke-width="1.3"></ellipse><ellipse cx="19" cy="6.5" rx="5" ry="6.5" transform="rotate(18 19 6.5)" fill="#FFFFFF" stroke="#1F1A14" stroke-width="1.3"></ellipse><ellipse cx="16" cy="17" rx="12" ry="8.5" fill="#F6C24E" stroke="#1F1A14" stroke-width="1.4"></ellipse><path d="M10 9.6 C8.6 13, 8.6 21, 10 24.4 M15 8.6 C13.6 13, 13.6 21, 15 25.4 M20 8.8 C18.8 13, 18.8 21, 20 25.2" fill="none" stroke="#1F1A14" stroke-width="2.4"></path><path d="M4.5 17 L1 17" stroke="#1F1A14" stroke-width="1.4" stroke-linecap="round"></path><circle cx="24.5" cy="15.5" r="1.3" fill="#1F1A14"></circle><path d="M25 9.5 C26 6, 27.5 5, 29 5 M27 10.5 C29 8, 30.5 7.6, 32 7.8" fill="none" stroke="#1F1A14" stroke-width="1.1" stroke-linecap="round"></path><circle cx="29.2" cy="5" r="1.1" fill="#1F1A14"></circle><circle cx="32.2" cy="7.8" r="1.1" fill="#1F1A14"></circle></svg></div></div>
+
+<div style="position: absolute; left: 0; right: 0; top: 52px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 0 22px; text-align: center">
+<div style="position: relative; align-self: flex-start; margin: 24px 0 0 2px; width: 230px; height: 248px; transform: rotate(-7deg); filter: drop-shadow(0 10px 14px rgba(180, 130, 30, 0.16))">
+<img class="hover" src="images/cbee-flower.webp" alt="Bee with a flower peeking from behind the envelope" style="position: absolute; left: 176px; top: 104px; width: 88px; height: 83px; transform: rotate(12deg); z-index: 0">
+<svg role="img" aria-label="Soft yellow envelope with a note" viewBox="0 0 230 248" style="position: relative; z-index: 1; display: block; width: 230px; height: 248px; overflow: visible">
+<path d="M14 100 L115 26 L216 100 Z" fill="#F8DC8C" stroke="#C9A15A" stroke-width="1.6" stroke-linejoin="round"></path>
+<rect x="14" y="98" width="202" height="140" rx="12" fill="#FAE19A" stroke="#C9A15A" stroke-width="1.6"></rect>
+<g transform="rotate(-2 115 110)"><rect x="34" y="46" width="164" height="132" rx="10" fill="#FFFDF4" stroke="#C9A15A" stroke-width="1.6"></rect>
+<path d="M50 150 H180 M50 162 H150" stroke="#F1E8D4" stroke-width="3" stroke-linecap="round"></path></g>
+<path d="M14 108 L104 176 Q115 184 126 176 L216 108 L216 226 Q216 238 204 238 L26 238 Q14 238 14 226 Z" fill="#FCE7A8" stroke="#C9A15A" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M18 234 L98 170 M212 234 L132 170" fill="none" stroke="#C9A15A" stroke-width="1.4" stroke-linecap="round" opacity=".55"></path>
+<path d="M30 206 Q40 214 52 216" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".8"></path>
+<circle cx="115" cy="178" r="22" fill="#EDBE55" stroke="#C9A15A" stroke-width="1.6"></circle>
+<g fill="#F7D676" stroke="#B98A3A" stroke-width="1"><ellipse cx="115" cy="168" rx="5" ry="7"></ellipse><ellipse cx="115" cy="188" rx="5" ry="7"></ellipse><ellipse cx="105" cy="178" rx="7" ry="5"></ellipse><ellipse cx="125" cy="178" rx="7" ry="5"></ellipse></g>
+<circle cx="115" cy="178" r="4.5" fill="#C08A2E" stroke="#B98A3A" stroke-width="1"></circle>
+<path d="M104 166 Q108 162 113 162" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".8"></path>
+</svg>
+<p style="position: absolute; z-index: 2; left: 33px; top: 77px; width: 168px; margin: 0; text-align: center; font-family: Parisienne, cursive; font-weight: 400; font-size: 21px; line-height: 1.15; color: #3A2A14; height: 65px">Our little <b><span style="color: rgb(74, 47, 12)">bae bee</span><br></b>is on the way!</p>
+</div>
+
+<div class="rise d1" style="position: relative; width: 100%; box-sizing: border-box; margin-top: 26px; padding: 7px; border: 2px solid #E9B949; border-radius: 170px 170px 30px 30px; background: #FFFDF6; box-shadow: 0 12px 32px rgba(180, 130, 30, 0.14)">
+<svg aria-hidden="true" viewBox="0 0 120 74" style="position: absolute; left: 50%; top: -38px; width: 120px; height: 74px; margin-left: -60px; z-index: 3"><path d="M60 30 C44 6 14 4 10 20 C6 36 34 44 60 34 Z" fill="#F6C453" stroke="#B7791F" stroke-width="2" stroke-linejoin="round"></path><path d="M60 30 C76 6 106 4 110 20 C114 36 86 44 60 34 Z" fill="#F6C453" stroke="#B7791F" stroke-width="2" stroke-linejoin="round"></path><path d="M24 20 C34 18 46 24 54 30 M96 20 C86 18 74 24 66 30" fill="none" stroke="#B7791F" stroke-width="1.4" stroke-linecap="round" opacity=".6"></path><path d="M55 36 L40 70 L49 65 L53 72 L60 38 Z" fill="#F0B43A" stroke="#B7791F" stroke-width="2" stroke-linejoin="round"></path><path d="M65 36 L80 70 L71 65 L67 72 L60 38 Z" fill="#F0B43A" stroke="#B7791F" stroke-width="2" stroke-linejoin="round"></path><rect x="52" y="24" width="16" height="16" rx="6" fill="#E9A426" stroke="#B7791F" stroke-width="2"></rect></svg>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 62px 16px 30px; border: 1.5px dashed #EBCB7C; border-radius: 162px 162px 24px 24px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+<p lang="ar" dir="rtl" style="margin: 0; font-family: Amiri, serif; font-size: 30px; line-height: 1.3; color: #5A3B12">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 17px; line-height: 1.5; color: #5A3B12; font-size: 16px; max-width: 310px">By the Grace of Allah, Vasilat-e-Panjatan Pak (A.S.), Janab-e-Abbas (A.S.) and with the Dua Mubarak of Syedna Ali Qadr Mufaddal Saifuddin (T.U.S.)</p>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 1.32px; color: #7A5A2B">Please be our guest at the</p>
+<h1 style="margin: 0; width: 100%; text-align: center; white-space: nowrap; font-family: Parisienne, cursive; font-weight: 400; font-size: 54px; line-height: 1.05; color: #4a2f0c">Agarni <br>Shita-bee</h1>
+</div>
+
+<div style="width: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; width: 100%">
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B; font-size: 11px; border-right: 1.5px solid #F2D78E; padding: 6px 0">Friday</p>
+<div style="display: flex; flex-direction: column; align-items: center">
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 46px; line-height: 1; color: #5A3B12">15</p>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B; font-size: 11px">January 2027</p>
+</div>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B; font-size: 11px; border-left: 1.5px solid #F2D78E; padding: 6px 0">11:00 AM</p>
+</div>
+<div style="width: 60px; height: 1.5px; background: #F2D78E"></div>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 11px; color: #5A3B12; text-decoration-line: none; letter-spacing: 1.32px"><u style="text-decoration-line: none">Masakin Mohammediyah<br></u><span>Al Karim Atrium, <br>Al Nahda, <br>Dubai</span></p>
+<a class="breathe" href="https://maps.app.goo.gl/HyH1xbqcSLhkudrTA" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: 999px; background: #F4B73A; color: #4A2F0C; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; letter-spacing: 0.04em; text-decoration: none; border: none">View location</a>
+</div>
+</div>
+</div>
+
+
+
+
+<div class="rise d5" style="background: #FFFDF6; border: 1.5px solid #F2D78E; border-radius: 28px; box-shadow: 0 10px 30px rgba(180, 130, 30, 0.12); width: 100%; box-sizing: border-box; padding: 26px 18px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<h2 style="margin: 0; font-family: Parisienne, cursive; font-weight: 400; font-size: 38px; line-height: 1.1; color: #5A3B12">Save the date</h2>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.18em; color: #7A5A2B; font-size: 11px">Counting down the days</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0; border-radius: 18px; background: #FFF1C9">
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 26px; line-height: 1; color: #5A3B12"><span id="cd-days">00</span></span>
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 0.12em; color: #7A5A2B">Days</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0; border-radius: 18px; background: #FFF1C9">
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 26px; line-height: 1; color: #5A3B12"><span id="cd-hours">00</span></span>
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 0.12em; color: #7A5A2B">Hours</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0; border-radius: 18px; background: #FFF1C9">
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 26px; line-height: 1; color: #5A3B12"><span id="cd-mins">00</span></span>
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 0.12em; color: #7A5A2B">Mins</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0; border-radius: 18px; background: #FFF1C9">
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 26px; line-height: 1; color: #5A3B12"><span id="cd-secs">00</span></span>
+<span style="font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 0.12em; color: #7A5A2B">Secs</span>
+</div>
+</div>
+</div>
+
+
+<div class="rise d6" style="margin-top: 56px; background: #FFFDF6; border: 1.5px solid #F2D78E; border-radius: 28px; box-shadow: 0 10px 30px rgba(180, 130, 30, 0.12); width: 100%; box-sizing: border-box; padding: 26px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; position: relative">
+<h2 style="margin: 0; font-family: Parisienne, cursive; font-weight: 400; font-size: 38px; line-height: 1.1; color: #5A3B12">Kindly,&nbsp;</h2>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 0.18em; color: #7A5A2B">let us know by <br>5th January 2027</p>
+
+<a class="breathe" href="#rsvp" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 32px; border-radius: 999px; background: #F4B73A; color: #4A2F0C; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; letter-spacing: 0.04em; text-decoration: none; border: none">RSVP</a>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 10px">
+<p style="margin: 0; font-family: Parisienne, cursive; font-weight: 400; font-size: 34px; color: #8A5300">With love,</p>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 11px; letter-spacing: 1.32px; color: #7A5A2B">Gandhi family</p>
+</div>
+</div>
+<img src="images/meadow2.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 390px; height: 179px; z-index: 1">
+<p class="credit">Designed &amp; created by Zainab ZN · <a href="tel:+971503867110">+971 50 386 7110</a></p>
+</div>
+
+</section>
+<section class="screen" id="s-rsvp" aria-label="RSVP">
+<div style="position: relative; width: 390px; height: 1040px; overflow: hidden; background: #FFF9EA">
+<img src="images/sky-plain.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 1040px; object-fit: cover; object-position: center top; z-index: 0"><img src="images/honeydrip.webp" alt="" aria-hidden="true" style="position: absolute; left: 2px; top: 0px; width: 104px; height: 119px; z-index: 1"><img src="images/meadow2.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 390px; height: 179px; z-index: 1">
+
+
+<img class="w2" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -6s; position: absolute; left: 326px; top: 70px; width: 30px; height: 27px; transform: rotate(10deg); z-index: 3">
+<img class="w1" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -9s; position: absolute; left: 4px; top: 520px; width: 26px; height: 26px; transform: rotate(-8deg); z-index: 3">
+<img class="w2" src="images/sb3.webp" alt="" aria-hidden="true" style="animation-delay: -1s; position: absolute; left: 358px; top: 780px; width: 26px; height: 27px; transform: rotate(8deg); z-index: 3">
+<img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -4s; position: absolute; left: 48px; top: 920px; width: 28px; height: 25px; transform: rotate(-6deg); z-index: 3">
+<img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -7s; position: absolute; left: 129px; top: 950px; width: 28px; height: 28px; transform: rotate(10deg); z-index: 3">
+
+
+
+<div style="position: absolute; left: 0; right: 0; top: 150px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 22px; padding: 0 22px">
+<div id="rsvpHead" class="rise d1" style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+<h1 style="margin: 0; font-family: Parisienne, cursive; font-weight: 400; font-size: 48px; line-height: 1.05; color: #8A5300">Will you be there?</h1>
+
+</div>
+<div id="thanks" hidden>
+<div class="rise" style="background: #FFFDF6; border: 1.5px solid #F2D78E; border-radius: 28px; box-shadow: 0 10px 30px rgba(180, 130, 30, 0.12); width: 100%; box-sizing: border-box; padding: 36px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<h2 style="margin: 0; font-family: Parisienne, cursive; font-weight: 400; font-size: 38px; line-height: 1.1; color: #5A3B12">Thank you!</h2>
+<div id="thxYes">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 17px; line-height: 1.55; color: #5A3B12">We can’t wait to celebrate with you.</p>
+</div>
+<div id="thxNo" hidden>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 17px; line-height: 1.55; color: #5A3B12">We will miss you, and we are so grateful for your love.</p>
+</div>
+<a href="#invite" style="font-family: Cinzel, serif; font-weight: 600; font-size: 14px; letter-spacing: 0.08em">Back to the invitation</a>
+</div>
+</div>
+<div id="formWrap">
+<div class="rise d2" style="background: #FFFDF6; border: 1.5px solid #F2D78E; border-radius: 28px; box-shadow: 0 10px 30px rgba(180, 130, 30, 0.12); width: 100%; box-sizing: border-box; padding: 26px 22px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="guestName" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">Name</label>
+<input id="guestName" type="text" placeholder="Full name" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">Will you be joining us?</p>
+<button type="button" aria-pressed="false" id="attYes" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; cursor: pointer; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; color: #5A3B12; transition: background .25s, border-color .25s; border: 1.5px solid #EBCB7C; background: #FFFFFF">Absolutely, I'll bee there!</button>
+<button type="button" aria-pressed="false" id="attNo" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; cursor: pointer; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; color: #5A3B12; transition: background .25s, border-color .25s; border: 1.5px solid #EBCB7C; background: #FFFFFF">Sadly, I can't bee there</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="guests" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">How many guests, including you?</label>
+<select id="guests" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="cover" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">A sweet wish</label>
+<input id="cover" type="text" placeholder="Optional" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12">
+</div>
+<button class="breathe" type="button" id="sendBtn" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: 999px; background: #F4B73A; color: #4A2F0C; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; letter-spacing: 0.04em; text-decoration: none; border: none; width: 100%; margin-top: 4px">Send reply</button>
+<a href="#invite" style="align-self: center; font-family: Cinzel, serif; font-weight: 600; font-size: 14px; letter-spacing: 0.08em">Back to the invitation</a>
+</div>
+</div>
+</div>
+<p class="credit">Designed &amp; created by Zainab ZN · <a href="tel:+971503867110">+971 50 386 7110</a></p>
+</div>
+
+</section>
+</main>
+<script>
+{
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwd8Ec81FZfFZX-HHV9zpELATZIfMv3mTczWGXubGwHai35Hu5uxFlltUfIMMA90Glb-Q/exec";
+const EVENT = new Date("2027-01-15T11:00:00+04:00").getTime();
+const screens = { open: document.getElementById("s-open"), invite: document.getElementById("s-invite"), rsvp: document.getElementById("s-rsvp") };
+
+function fit() {
+  const w = Math.min(window.innerWidth, 480);
+  const z = (w / 390).toFixed(4);
+  for (const s of Object.values(screens)) s.style.zoom = z;
+}
+fit();
+window.addEventListener("resize", fit);
+
+function show() {
+  const h = location.hash.replace("#", "");
+  const key = h === "invite" || h === "rsvp" ? h : "open";
+  for (const [k, s] of Object.entries(screens)) s.classList.toggle("on", k === key);
+  window.scrollTo(0, 0);
+  if (key === "open") {
+    const g = document.getElementById("beeGroup");
+    g.classList.remove("flyaway");
+    flying = false;
+  }
+}
+let flying = false;
+window.addEventListener("hashchange", show);
+show();
+
+document.getElementById("openBtn").addEventListener("click", () => {
+  if (flying) return;
+  flying = true;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("beeGroup").classList.add("flyaway");
+  setTimeout(() => { location.hash = "invite"; }, reduce ? 200 : 2350);
+});
+
+const pad = (n) => String(n).padStart(2, "0");
+function tick() {
+  let s = Math.max(0, Math.floor((EVENT - Date.now()) / 1000));
+  document.getElementById("cd-days").textContent = pad(Math.floor(s / 86400));
+  document.getElementById("cd-hours").textContent = pad(Math.floor((s % 86400) / 3600));
+  document.getElementById("cd-mins").textContent = pad(Math.floor((s % 3600) / 60));
+  document.getElementById("cd-secs").textContent = pad(s % 60);
+}
+tick();
+setInterval(tick, 1000);
+
+let attending = "";
+const yes = document.getElementById("attYes"), no = document.getElementById("attNo");
+function pick(v) {
+  attending = v;
+  yes.classList.toggle("picked", v === "Yes"); yes.setAttribute("aria-pressed", String(v === "Yes"));
+  no.classList.toggle("picked", v === "No"); no.setAttribute("aria-pressed", String(v === "No"));
+  err.hidden = true;
+}
+yes.addEventListener("click", () => pick("Yes"));
+no.addEventListener("click", () => pick("No"));
+
+const sendBtn = document.getElementById("sendBtn");
+const err = document.createElement("p");
+err.className = "err"; err.hidden = true; err.setAttribute("role", "alert");
+sendBtn.parentNode.insertBefore(err, sendBtn);
+
+sendBtn.addEventListener("click", async () => {
+  if (sendBtn.disabled) return;
+  const name = document.getElementById("guestName").value.trim();
+  if (!name || !attending) {
+    err.textContent = !name ? "Please add your full name." : "Please let us know if you can join us.";
+    err.hidden = false;
+    return;
+  }
+  sendBtn.disabled = true;
+  const label = sendBtn.textContent;
+  sendBtn.textContent = "Sending…";
+  const data = new URLSearchParams({
+    name,
+    attending: attending === "Yes" ? "Yes, attending" : "No, can't attend",
+    guests: attending === "Yes" ? document.getElementById("guests").value : "0",
+    wish: document.getElementById("cover").value.trim(),
+  });
+  let frame = document.getElementById("sheetSink");
+  if (!frame) {
+    frame = document.createElement("iframe");
+    frame.name = "sheetSink"; frame.id = "sheetSink"; frame.hidden = true;
+    document.body.appendChild(frame);
+  }
+  const form = document.createElement("form");
+  form.method = "POST"; form.action = SHEET_URL; form.target = "sheetSink"; form.hidden = true;
+  for (const [k, v] of data) {
+    const i = document.createElement("input");
+    i.type = "hidden"; i.name = k; i.value = v; form.appendChild(i);
+  }
+  document.body.appendChild(form);
+  form.submit();
+  await new Promise((r) => setTimeout(r, 900));
+  form.remove();
+  document.getElementById("thxYes").hidden = attending !== "Yes";
+  document.getElementById("thxNo").hidden = attending === "Yes";
+  document.getElementById("formWrap").hidden = true;
+  document.getElementById("thanks").hidden = false;
+  document.getElementById("rsvpHead").hidden = true;
+  window.scrollTo(0, 0);
+});
+}
+</script>
+</body>
+</html>
