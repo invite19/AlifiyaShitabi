@@ -117,7 +117,7 @@ a{color:#7A4E00}a:hover{color:#5A3B12}
 @keyframes w4{0%,100%{translate:0 0}35%{translate:-20px -16px}65%{translate:10px -24px}}
 @media (prefers-reduced-motion: reduce){.w1,.w2,.w3,.w4{animation:none!important}}
 
-.credit{position:absolute;left:0;right:0;bottom:8px;z-index:4;margin:0 auto;width:fit-content;max-width:none;white-space:nowrap;padding:4px 12px;border-radius:999px;background:rgba(255,249,234,.82);font-family:Cinzel,serif;font-weight:600;font-size:10px;line-height:1.3;letter-spacing:.06em;color:#6B4B1E;text-align:center;transform:scale(.72);transform-origin:50% 100%}.credit a{color:inherit;text-decoration:none}
+.credit{position:absolute;left:0;right:0;bottom:6px;z-index:4;margin:0;white-space:nowrap;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:11px;line-height:1.3;letter-spacing:.01em;color:#5E5446;text-align:center;text-shadow:0 0 6px rgba(255,255,255,.9),0 0 2px rgba(255,255,255,.9)}.credit a{color:inherit;text-decoration:none}
 </style>
 </head>
 <body>
@@ -255,12 +255,12 @@ a{color:#7A4E00}a:hover{color:#5A3B12}
 
 </section>
 <section class="screen" id="s-rsvp" aria-label="RSVP">
-<div style="position: relative; width: 390px; height: 1040px; overflow: hidden; background: #FFF9EA">
-<img src="images/sky-plain.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 1040px; object-fit: cover; object-position: center top; z-index: 0"><img src="images/honeydrip.webp" alt="" aria-hidden="true" style="position: absolute; left: 2px; top: 0px; width: 104px; height: 119px; z-index: 1"><img src="images/meadow2.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 390px; height: 179px; z-index: 1">
+<div style="position: relative; width: 390px; height: 1070px; overflow: hidden; background: #FFF9EA">
+<img src="images/sky-plain.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 390px; height: 1070px; object-fit: cover; object-position: center top; z-index: 0"><img src="images/honeydrip.webp" alt="" aria-hidden="true" style="position: absolute; left: 2px; top: 0px; width: 104px; height: 119px; z-index: 1"><img src="images/meadow2.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 390px; height: 179px; z-index: 1">
 
 
 <img class="w2" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -6s; position: absolute; left: 326px; top: 70px; width: 30px; height: 27px; transform: rotate(10deg); z-index: 3">
-<img class="w1" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -9s; position: absolute; left: 4px; top: 520px; width: 26px; height: 26px; transform: rotate(-8deg); z-index: 3">
+<img class="w1" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -9s; position: absolute; left: 14px; top: 330px; width: 26px; height: 26px; transform: rotate(-8deg); z-index: 3">
 <img class="w2" src="images/sb3.webp" alt="" aria-hidden="true" style="animation-delay: -1s; position: absolute; left: 358px; top: 780px; width: 26px; height: 27px; transform: rotate(8deg); z-index: 3">
 <img class="w1" src="images/sb1.webp" alt="" aria-hidden="true" style="animation-delay: -4s; position: absolute; left: 48px; top: 920px; width: 28px; height: 25px; transform: rotate(-6deg); z-index: 3">
 <img class="w2" src="images/sb2.webp" alt="" aria-hidden="true" style="animation-delay: -7s; position: absolute; left: 129px; top: 950px; width: 28px; height: 28px; transform: rotate(10deg); z-index: 3">
@@ -296,8 +296,11 @@ a{color:#7A4E00}a:hover{color:#5A3B12}
 <button type="button" aria-pressed="false" id="attNo" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; cursor: pointer; font-family: Cinzel, serif; font-weight: 600; font-size: 15px; color: #5A3B12; transition: background .25s, border-color .25s; border: 1.5px solid #EBCB7C; background: #FFFFFF">Sadly, I can't bee there</button>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
-<label for="guests" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">How many guests, including you?</label>
-<select id="guests" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<p style="margin: 0; font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">How many guests, including you?</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="female" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B; font-size: 11px">Female</label><select id="female" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="male" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B; font-size: 11px">Male</label><select id="male" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 16px; border: 1.5px solid #EBCB7C; background: #FFFFFF; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 15px; color: #5A3B12"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="cover" style="font-family: Cinzel, serif; font-weight: 600; font-size: 12px; letter-spacing: 0.12em; color: #7A5A2B">A sweet wish</label>
@@ -378,6 +381,7 @@ function pick(v) {
   err.hidden = true;
 }
 yes.addEventListener("click", () => pick("Yes"));
+for (const id of ["female", "male"]) document.getElementById(id).addEventListener("change", () => { err.hidden = true; });
 no.addEventListener("click", () => pick("No"));
 
 const sendBtn = document.getElementById("sendBtn");
@@ -388,6 +392,11 @@ sendBtn.parentNode.insertBefore(err, sendBtn);
 sendBtn.addEventListener("click", async () => {
   if (sendBtn.disabled) return;
   const name = document.getElementById("guestName").value.trim();
+  if (attending === "Yes" && document.getElementById("female").value === "0" && document.getElementById("male").value === "0") {
+    err.textContent = "Please choose how many female and male guests are coming.";
+    err.hidden = false;
+    return;
+  }
   if (!name || !attending) {
     err.textContent = !name ? "Please add your full name." : "Please let us know if you can join us.";
     err.hidden = false;
@@ -399,7 +408,9 @@ sendBtn.addEventListener("click", async () => {
   const data = new URLSearchParams({
     name,
     attending: attending === "Yes" ? "Yes, attending" : "No, can't attend",
-    guests: attending === "Yes" ? document.getElementById("guests").value : "0",
+    female: attending === "Yes" ? document.getElementById("female").value : "0",
+    male: attending === "Yes" ? document.getElementById("male").value : "0",
+    guests: attending === "Yes" ? String(+document.getElementById("female").value + +document.getElementById("male").value) : "0",
     wish: document.getElementById("cover").value.trim(),
   });
   let frame = document.getElementById("sheetSink");
